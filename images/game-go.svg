@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Minimalist editorial illustration of a Go board with stones and territory lines">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.14  0 0 0 0 0.17  0 0 0 0 0.21  0 0 0 0.045 0"/>
+      <feComposite in2="SourceGraphic" operator="over"/>
+    </filter>
+    <radialGradient id="stoneDark" cx="34%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3c4c63"/>
+      <stop offset="55%" stop-color="#1c3d63"/>
+      <stop offset="100%" stop-color="#111d2c"/>
+    </radialGradient>
+    <radialGradient id="stoneLight" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#efece4"/>
+      <stop offset="100%" stop-color="#cfc8b8"/>
+    </radialGradient>
+    <radialGradient id="stoneBrass" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#c39d5b"/>
+      <stop offset="60%" stop-color="#8c6a32"/>
+      <stop offset="100%" stop-color="#5d441d"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm ivory paper backdrop -->
+  <rect width="800" height="450" fill="#f3f1ec"/>
+
+  <!-- Subtle architectural diagonal background planes -->
+  <polygon points="0,0 320,0 140,450 0,450" fill="#e9e4d9"/>
+  <polygon points="590,0 800,0 800,450 470,450" fill="#ebe7dc" opacity="0.65"/>
+
+  <!-- Isometric Go board slab -->
+  <g transform="translate(400, 232)">
+    <!-- Cast shadow -->
+    <polygon points="-250,48 0,175 268,38 18,-88" fill="#182230" opacity="0.1"/>
+    <!-- Board side faces -->
+    <polygon points="-230,22 0,138 0,158 -230,42" fill="#1c3d63"/>
+    <polygon points="0,138 230,22 230,42 0,158" fill="#132944"/>
+    <!-- Board top surface -->
+    <polygon points="-230,22 0,-94 230,22 0,138" fill="#faf8f3" stroke="#232b36" stroke-width="1.6"/>
+
+    <!-- Subtle brass territory highlight zone -->
+    <polygon points="-92,-24 0,-70 92,-24 0,22" fill="#8c6a32" opacity="0.09"/>
+    <polygon points="-92,46 -23,11 46,46 -23,81" fill="#1c3d63" opacity="0.08"/>
+
+    <!-- 10x10 Isometric Grid -->
+    <g stroke="#232b36" stroke-width="1" opacity="0.62">
+      <!-- Lines going bottom-right -->
+      <line x1="-207" y1="10.5" x2="23" y2="126.5"/>
+      <line x1="-184" y1="-1" x2="46" y2="115"/>
+      <line x1="-161" y1="-12.5" x2="69" y2="103.5"/>
+      <line x1="-138" y1="-24" x2="92" y2="92"/>
+      <line x1="-115" y1="-35.5" x2="115" y2="80.5"/>
+      <line x1="-92" y1="-47" x2="138" y2="69"/>
+      <line x1="-69" y1="-58.5" x2="161" y2="57.5"/>
+      <line x1="-46" y1="-70" x2="184" y2="46"/>
+      <line x1="-23" y1="-81.5" x2="207" y2="34.5"/>
+      <!-- Lines going top-right -->
+      <line x1="-207" y1="33.5" x2="23" y2="-82.5"/>
+      <line x1="-184" y1="45" x2="46" y2="-71"/>
+      <line x1="-161" y1="56.5" x2="69" y2="-59.5"/>
+      <line x1="-138" y1="68" x2="92" y2="-48"/>
+      <line x1="-115" y1="79.5" x2="115" y2="-36.5"/>
+      <line x1="-92" y1="91" x2="138" y2="-25"/>
+      <line x1="-69" y1="102.5" x2="161" y2="-13.5"/>
+      <line x1="-46" y1="114" x2="184" y2="-2"/>
+      <line x1="-23" y1="125.5" x2="207" y2="9.5"/>
+    </g>
+
+    <!-- Dashed brass tactical line -->
+    <line x1="-92" y1="-24" x2="92" y2="68" stroke="#8c6a32" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.75"/>
+
+    <!-- Go stones (shadows + biconvex ellipses) -->
+    <!-- Dark / Navy cluster -->
+    <g>
+      <ellipse cx="-88" cy="-19" rx="16" ry="9" fill="#182230" opacity="0.18"/>
+      <ellipse cx="-92" cy="-24" rx="16" ry="10.5" fill="url(#stoneDark)"/>
+
+      <ellipse cx="-42" cy="4" rx="16" ry="9" fill="#182230" opacity="0.18"/>
+      <ellipse cx="-46" cy="-1" rx="16" ry="10.5" fill="url(#stoneDark)"/>
+
+      <ellipse cx="-65" cy="15" rx="16" ry="9" fill="#182230" opacity="0.18"/>
+      <ellipse cx="-69" cy="10" rx="16" ry="10.5" fill="url(#stoneDark)"/>
+
+      <ellipse cx="-19" cy="39" rx="16" ry="9" fill="#182230" opacity="0.18"/>
+      <ellipse cx="-23" cy="34" rx="16" ry="10.5" fill="url(#stoneDark)"/>
+
+      <ellipse cx="4" cy="50" rx="16" ry="9" fill="#182230" opacity="0.18"/>
+      <ellipse cx="0" cy="45" rx="16" ry="10.5" fill="url(#stoneDark)"/>
+
+      <ellipse cx="50" cy="27" rx="16" ry="9" fill="#182230" opacity="0.18"/>
+      <ellipse cx="46" cy="22" rx="16" ry="10.5" fill="url(#stoneDark)"/>
+    </g>
+
+    <!-- Ivory stones -->
+    <g>
+      <ellipse cx="4" cy="-42" rx="16" ry="9" fill="#182230" opacity="0.16"/>
+      <ellipse cx="0" cy="-47" rx="16" ry="10.5" fill="url(#stoneLight)" stroke="#bfb8a8" stroke-width="0.7"/>
+
+      <ellipse cx="27" cy="-30" rx="16" ry="9" fill="#182230" opacity="0.16"/>
+      <ellipse cx="23" cy="-35" rx="16" ry="10.5" fill="url(#stoneLight)" stroke="#bfb8a8" stroke-width="0.7"/>
+
+      <ellipse cx="50" cy="-19" rx="16" ry="9" fill="#182230" opacity="0.16"/>
+      <ellipse cx="46" cy="-24" rx="16" ry="10.5" fill="url(#stoneLight)" stroke="#bfb8a8" stroke-width="0.7"/>
+
+      <ellipse cx="4" cy="4" rx="16" ry="9" fill="#182230" opacity="0.16"/>
+      <ellipse cx="0" cy="-1" rx="16" ry="10.5" fill="url(#stoneLight)" stroke="#bfb8a8" stroke-width="0.7"/>
+
+      <ellipse cx="-88" cy="50" rx="16" ry="9" fill="#182230" opacity="0.16"/>
+      <ellipse cx="-92" cy="45" rx="16" ry="10.5" fill="url(#stoneLight)" stroke="#bfb8a8" stroke-width="0.7"/>
+
+      <ellipse cx="96" cy="50" rx="16" ry="9" fill="#182230" opacity="0.16"/>
+      <ellipse cx="92" cy="45" rx="16" ry="10.5" fill="url(#stoneLight)" stroke="#bfb8a8" stroke-width="0.7"/>
+    </g>
+
+    <!-- Single focal brass stone (key move) -->
+    <g>
+      <circle cx="92" cy="-2" r="24" fill="none" stroke="#8c6a32" stroke-width="1.2" opacity="0.45"/>
+      <ellipse cx="96" cy="3" rx="16.5" ry="9.5" fill="#182230" opacity="0.22"/>
+      <ellipse cx="92" cy="-2" rx="16.5" ry="11" fill="url(#stoneBrass)"/>
+    </g>
+  </g>
+
+  <!-- Floating editorial stone bowls accent (subtle corner geometry) -->
+  <circle cx="118" cy="96" r="24" fill="#1c3d63" opacity="0.9"/>
+  <circle cx="118" cy="96" r="17" fill="#111d2c"/>
+  <circle cx="696" cy="356" r="24" fill="#8c6a32" opacity="0.22"/>
+  <circle cx="696" cy="356" r="11" fill="#8c6a32" opacity="0.88"/>
+
+  <!-- Fine archival paper grain overlay -->
+  <rect width="800" height="450" fill="transparent" filter="url(#grain)" opacity="0.6"/>
+</svg>

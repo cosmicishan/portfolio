@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Minimalist editorial illustration symbolizing rapid calculation, spatial symmetry, memory matrices, and pure logic">
+  <defs>
+    <filter id="grainU" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.9  0 0 0 0 0.9  0 0 0 0 0.92  0 0 0 0.04 0"/>
+      <feComposite in2="SourceGraphic" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Deep charcoal-slate chalkboard backdrop -->
+  <rect width="800" height="450" fill="#1b2430"/>
+
+  <!-- Subtle architectural coordinate grid -->
+  <g stroke="#f3f1ec" stroke-width="0.6" opacity="0.09">
+    <line x1="80" y1="0" x2="80" y2="450"/>
+    <line x1="160" y1="0" x2="160" y2="450"/>
+    <line x1="240" y1="0" x2="240" y2="450"/>
+    <line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/>
+    <line x1="560" y1="0" x2="560" y2="450"/>
+    <line x1="640" y1="0" x2="640" y2="450"/>
+    <line x1="720" y1="0" x2="720" y2="450"/>
+    <line x1="0" y1="75" x2="800" y2="75"/>
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="0" y1="225" x2="800" y2="225"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="375" x2="800" y2="375"/>
+  </g>
+
+  <!-- Compass arcs & symmetry geometry -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="400" cy="225" r="168" stroke="#f3f1ec" stroke-width="1" opacity="0.22"/>
+    <circle cx="400" cy="225" r="124" stroke="#8c6a32" stroke-width="1.3" stroke-dasharray="6 6" opacity="0.65"/>
+    <circle cx="290" cy="225" r="96" stroke="#82b6f0" stroke-width="1.1" opacity="0.28"/>
+    <circle cx="510" cy="225" r="96" stroke="#82b6f0" stroke-width="1.1" opacity="0.28"/>
+  </g>
+
+  <!-- Left: Rotating geometric polyhedron / icosahedron motif -->
+  <g transform="translate(185, 225)">
+    <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" fill="#1c3d63" stroke="#f3f1ec" stroke-width="1.6" opacity="0.92"/>
+    <polygon points="0,-78 68,39 -68,39" fill="#2b5585" opacity="0.55"/>
+    <polygon points="0,78 68,-39 -68,-39" fill="none" stroke="#8c6a32" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="6" fill="#f3f1ec"/>
+    <line x1="0" y1="-78" x2="0" y2="78" stroke="#f3f1ec" stroke-width="0.9" opacity="0.45"/>
+    <line x1="-68" y1="-39" x2="68" y2="39" stroke="#f3f1ec" stroke-width="0.9" opacity="0.45"/>
+    <line x1="68" y1="-39" x2="-68" y2="39" stroke="#f3f1ec" stroke-width="0.9" opacity="0.45"/>
+  </g>
+
+  <!-- Center: Minimalist sculptural brass hourglass -->
+  <g transform="translate(400, 225)">
+    <!-- Soft spotlight behind hourglass -->
+    <circle cx="0" cy="0" r="78" fill="#8c6a32" opacity="0.14"/>
+    <!-- Caps -->
+    <rect x="-56" y="-102" width="112" height="11" rx="3" fill="#8c6a32"/>
+    <rect x="-56" y="91" width="112" height="11" rx="3" fill="#8c6a32"/>
+    <!-- Glass outline -->
+    <path d="M -44,-91 C -44,-38 -10,-14 -6,0 C -10,14 -44,38 -44,91 L 44,91 C 44,38 10,14 6,0 C 10,-14 44,-38 44,-91 Z" fill="#16202b" stroke="#f3f1ec" stroke-width="1.8"/>
+    <!-- Top ivory sand -->
+    <path d="M -31,-56 L 31,-56 C 24,-34 10,-18 3,-6 L -3,-6 C -10,-18 -24,-34 -31,-56 Z" fill="#f3f1ec" opacity="0.88"/>
+    <!-- Falling stream -->
+    <line x1="0" y1="-4" x2="0" y2="56" stroke="#c39d5b" stroke-width="2" stroke-dasharray="3 4"/>
+    <!-- Bottom brass sand mound -->
+    <path d="M -37,90 L 37,90 L 0,48 Z" fill="#8c6a32"/>
+  </g>
+
+  <!-- Right: Memory matrix (4x4 abstract tiles) -->
+  <g transform="translate(550, 145)">
+    <!-- Tile frame -->
+    <rect x="-12" y="-12" width="156" height="156" rx="8" fill="#151d28" stroke="#f3f1ec" stroke-width="1.2" opacity="0.85"/>
+    <!-- Row 0 -->
+    <rect x="0" y="0" width="28" height="28" rx="4" fill="#1c3d63"/>
+    <rect x="35" y="0" width="28" height="28" rx="4" fill="#8c6a32"/>
+    <rect x="70" y="0" width="28" height="28" rx="4" fill="#233041"/>
+    <rect x="105" y="0" width="28" height="28" rx="4" fill="#f3f1ec"/>
+    <!-- Row 1 -->
+    <rect x="0" y="35" width="28" height="28" rx="4" fill="#f3f1ec"/>
+    <rect x="35" y="35" width="28" height="28" rx="4" fill="#233041"/>
+    <rect x="70" y="35" width="28" height="28" rx="4" fill="#1c3d63"/>
+    <rect x="105" y="35" width="28" height="28" rx="4" fill="#233041"/>
+    <!-- Row 2 -->
+    <rect x="0" y="70" width="28" height="28" rx="4" fill="#233041"/>
+    <rect x="35" y="70" width="28" height="28" rx="4" fill="#1c3d63"/>
+    <rect x="70" y="70" width="28" height="28" rx="4" fill="#8c6a32"/>
+    <rect x="105" y="70" width="28" height="28" rx="4" fill="#233041"/>
+    <!-- Row 3 -->
+    <rect x="0" y="105" width="28" height="28" rx="4" fill="#8c6a32"/>
+    <rect x="35" y="105" width="28" height="28" rx="4" fill="#233041"/>
+    <rect x="70" y="105" width="28" height="28" rx="4" fill="#f3f1ec"/>
+    <rect x="105" y="105" width="28" height="28" rx="4" fill="#1c3d63"/>
+  </g>
+
+  <!-- Corner brass register marks -->
+  <g stroke="#8c6a32" stroke-width="1.5" opacity="0.7">
+    <path d="M 32 52 L 32 32 L 52 32"/>
+    <path d="M 748 32 L 768 32 L 768 52"/>
+    <path d="M 32 398 L 32 418 L 52 418"/>
+    <path d="M 748 418 L 768 418 L 768 398"/>
+  </g>
+
+  <rect width="800" height="450" fill="transparent" filter="url(#grainU)" opacity="0.65"/>
+</svg>
